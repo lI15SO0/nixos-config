@@ -7,10 +7,11 @@
     glsl_analyzer
     lua-language-server
     mesonlsp
-    neocmakelsp
+    # neocmakelsp
     rust-analyzer
     taplo
     yaml-language-server
+	jdt-language-server
 
     # nixd
     nil

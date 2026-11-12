@@ -39,5 +39,8 @@
 
 		# Video editor
 		kdePackages.kdenlive
+
+		# ffmpeg
+		ffmpeg-full
 	];
 }

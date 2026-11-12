@@ -17,6 +17,7 @@
     lldb
     gdb
     clang-tools
+	pkg-config
 
     # zig
     zvm
