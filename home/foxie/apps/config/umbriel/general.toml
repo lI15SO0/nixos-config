@@ -21,3 +21,4 @@ xwayland_native_resolution = true
 # Modal dialogs hang on their parent window and follow it. Turn this off to keep them ordinary windows.
 # attach_modal_dialogs = false
 
+show_cheatsheet = false
