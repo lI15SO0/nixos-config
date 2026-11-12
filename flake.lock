@@ -38,32 +38,10 @@
         "url": "https://mirrors.nju.edu.cn/git/nixpkgs.git"
       }
     },
-    "noctalia": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1794447720,
-        "narHash": "sha256-JFT5v+NFN6j/5nDZ5oKizflUsGJNMvwCOdt+4zZ0IX8=",
-        "ref": "refs/heads/main",
-        "rev": "c2573248a89470383e41b8e1ac432424691cbc1f",
-        "shallow": true,
-        "type": "git",
-        "url": "http://lunarserver.local:3000/MIRROR/noctalia"
-      },
-      "original": {
-        "shallow": true,
-        "type": "git",
-        "url": "http://lunarserver.local:3000/MIRROR/noctalia"
-      }
-    },
     "root": {
       "inputs": {
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs",
-        "noctalia": "noctalia"
+        "nixpkgs": "nixpkgs"
       }
     }
   },

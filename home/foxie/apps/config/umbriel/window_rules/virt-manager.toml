@@ -1,0 +1,6 @@
+# Keep compositor shortcuts available while a virtual machine window is focused.
+[[window_rule]]
+match.app_id = "^virt-manager$"
+allow_shortcuts_inhibit = false
+
+

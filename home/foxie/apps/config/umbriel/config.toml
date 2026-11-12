@@ -1,0 +1,43 @@
+# Umbriel starting configuration
+#
+# Copy this file to ~/.config/umbriel/config.toml. Most changes apply when the
+# file is saved. Check edits with `umbriel config validate`.
+#
+# Complete reference: https://docs.noctalia.dev/umbriel/
+#
+# Commented settings below are examples, not built-in defaults.
+
+# ==============================================================================
+# Includes
+
+# Optional split configuration
+# https://docs.noctalia.dev/umbriel/configuration/#include
+[include]
+files = [
+	"input.toml",
+	"general.toml",
+	"appearance.toml",
+	"keybinds.toml",
+	"animation.toml",
+	"layout.toml",
+	"window_rules/default.toml",
+	"layer_rules/default.toml",
+]
+
+[include.optional]
+files = [
+	"events.toml",
+	"output.toml",
+	"effects/default.toml"
+]
+
+# ==============================================================================
+# Screencast
+# By default, the first target-changing action during an active share asks for
+# confirmation. Disable that protection only if immediate keybind changes are
+# preferred.
+# https://docs.noctalia.dev/umbriel/configuration/#screencast
+#
+# [screencast]
+# disable_dynamic_confirmation = true
+

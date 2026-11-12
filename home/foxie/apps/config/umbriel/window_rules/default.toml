@@ -1,0 +1,34 @@
+[include]
+files  = [
+	"obs.toml",
+	"noctalia.toml",
+	"pip.toml",
+	"steam.toml",
+	"virt-manager.toml",
+]
+
+# ==============================================================================
+# Window rules
+# Rules combine in order, with later values overriding earlier ones.
+# https://docs.noctalia.dev/umbriel/window-rules/
+
+# Blur windows over the cached wallpaper blur. Set blur_optimized = false to
+# include overlapping windows behind them, at a GPU cost on every frame that
+# moves anything behind them.
+
+[[window_rule]]
+blur = true
+
+[[window_rule]]
+match.is_focused = false
+opacity = 0.8
+
+[[window_rule]]
+match.title = "^notificationtoasts_.+_desktop"
+default_position = { x = 0, y = 0, anchor = "bottom_right" }
+default_focused = false
+default_pinned = true
+
+
+
+

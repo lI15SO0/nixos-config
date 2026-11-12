@@ -1,0 +1,5 @@
+# Keep an application drawing while it is hidden on another workspace, for programs whose other work stalls without it.
+[[window_rule]]
+match.app_id = "^obs$"
+background_render = true
+

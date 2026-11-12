@@ -1,4 +1,4 @@
-{ pkgs, inputs, ... }:
+{ pkgs, ... }:
 {
   programs = {
     niri = {
@@ -13,7 +13,13 @@
   };
 
   services = {
-    displayManager.ly.enable = true;
+    displayManager = {
+      ly.enable = false;
+      noctalia-greeter = {
+        enable = true;
+      };
+
+    };
 
     gvfs.enable = true; # Enable usb driver auto mount.
     devmon.enable = true;
@@ -21,7 +27,8 @@
   };
 
   environment.systemPackages = with pkgs; [
-    inputs.noctalia.packages.${system}.default
+	noctalia
+
     # playerctl
     # brightnessctl
     ghostty
