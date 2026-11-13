@@ -9,7 +9,7 @@ border_width = 3
 corner_radius = 12
 
 [appearance.blur]
-radius = 0
+radius = 1
 
 [appearance.title_bar]
 mode = "off"
