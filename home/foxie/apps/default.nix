@@ -8,7 +8,6 @@
 		./niri.nix
 		./noctalia.nix
 		./starship.nix
-		./swaylock.nix
 		./zsh.nix
 	];
 }
