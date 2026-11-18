@@ -14,16 +14,16 @@
   ];
 
   programs = {
-	  #  nushell = {
-	  #    enable = true;
-	  #    plugins = with pkgs; [
-	  #      nushellPlugins.polars
-	  #      nushellPlugins.formats
-	  #      nushellPlugins.query
-	  #      nushellPlugins.gstat
-	  #    ];
-	  # package = pkgs.nushell;
-	  #  };
+    #  nushell = {
+    #    enable = true;
+    #    plugins = with pkgs; [
+    #      nushellPlugins.polars
+    #      nushellPlugins.formats
+    #      nushellPlugins.query
+    #      nushellPlugins.gstat
+    #    ];
+    # package = pkgs.nushell;
+    #  };
 
     zsh = {
       enable = true;
