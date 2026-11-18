@@ -1,4 +1,4 @@
-{ programs, ... }:
+{ ... }:
 {
 	programs.ghostty = {
 		enable = true;
@@ -24,9 +24,11 @@
 			macos-secure-input-indication = true;
 			gtk-wide-tabs = false;
 			gtk-titlebar = false;
+			working-directory = "home";
 			quick-terminal-autohide = true;
 			cursor-style-blink = false;
 			theme = "noctalia";
+			window-inherit-working-directory = false;
 		};
 	};
 }
