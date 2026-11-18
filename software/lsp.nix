@@ -12,6 +12,7 @@
     taplo
     yaml-language-server
 	jdt-language-server
+	tinymist
 
     # nixd
     nil
