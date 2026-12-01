@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
     fd
@@ -11,6 +11,8 @@
     dust
     file
     feh
+    mcfly
+    mcfly-fzf
   ];
 
   programs = {
@@ -34,22 +36,27 @@
         enable = true;
         plugins = [ "git" ];
       };
+      interactiveShellInit = lib.mkAfter "
+eval \"$(mcfly init zsh)\"
+eval \"$(mcfly-fzf init zsh)\"
+	  ";
       shellAliases = {
         e = "nvim";
       };
     };
+
     zoxide = {
       enable = true;
       enableZshIntegration = true;
     };
 
-    atuin = {
-      enable = true;
-      flags = [ "--disable-up-arrow" ];
-      enableZshIntegration = true;
-      settings = {
-        auto_sync = false;
-      };
-    };
+    # atuin = {
+    #   enable = true;
+    #   flags = [ "--disable-up-arrow" ];
+    #   enableZshIntegration = true;
+    #   settings = {
+    #     auto_sync = false;
+    #   };
+    # };
   };
 }

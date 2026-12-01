@@ -60,9 +60,6 @@
     # ocaml
     opam
 
-    # racket
-    racket
-
     # Vcs
     git
 
