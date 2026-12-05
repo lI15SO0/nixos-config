@@ -18,7 +18,7 @@
 	# filesystem
 	boot.zfs.forceImportRoot = true;
 	boot.zfs.extraPools = [
-		"LunarRepo"
+		"LunarStorage"
 	];
 
 	fileSystems."/" = {
